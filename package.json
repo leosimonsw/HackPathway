@@ -1,0 +1,14 @@
+{
+  "name": "lumenvoyage",
+  "version": "0.1.0",
+  "description": "Solo lab companion to log playful collector missions in a Web3 storytelling format.",
+  "type": "module",
+  "scripts": {
+    "inspire": "node --loader ts-node/esm src/cli.ts",
+    "log": "node --loader ts-node/esm -e \"import { logReflection, inspire } from './src/cli.js'; console.log(logReflection(inspire(7).id, 'Night time sketches felt good.', ['dyed linen']));\""
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.8.0"
+  }
+}
