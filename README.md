@@ -17,6 +17,11 @@ LumenVoyage is a personal web3 companion that mirrors how I would journal and pl
 2. Use `npm run log` to capture reflections after each tinkering session.
 3. Inspect the `journal/` output to review past missions and metadata (mood, medium, linked references).
 
+## Current Rituals
+- Capture one moodboard detail per day for a weekly drift.
+- Assign a “tone column” (color + feeling) to each mission before logging.
+- Write a quick note about what I would “try differently next time” and tuck it into the mission summary.
+
 ## Future Notes
 - Add a `plan/` folder for quarterly payloads so I can think in seasons.
 - Explore connecting to a mock DAO narrative where each mission earns a fictional badge.
