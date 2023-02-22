@@ -1,0 +1,17 @@
+# macOS cruft
+.DS_Store
+
+# Build artifacts
+node_modules/
+dist/
+coverage/
+
+# Environment hooks
+.env
+*.local
+
+# Personal logs
+*.log
+journal/tmp/
+
+AGENTS.md
